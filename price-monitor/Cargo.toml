@@ -1,0 +1,26 @@
+[package]
+name = "price-monitor"
+version = "0.1.0"
+edition = "2024"
+description = "Price monitor for tokens on DEX's"
+publish = false
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.5.4", features = ["derive", "cargo", "wrap_help"] }
+toml = "0.8.12"
+tracing = "0.1.40"
+yellowstone-vixen = "*"
+yellowstone-vixen-raydium-clmm-parser = { version = "*", features = [
+  "shared-data",
+] }
+# yellowstone-vixen-parser = { version = "*", features = [
+#   "proto",
+#   "token-extensions",
+#   "token-program",
+# ] }
+#yellowstone-vixen-meteora-amm-parser = "*"
+# yellowstone-vixen-solana-rpc-source = "*"
+bytemuck = "*"
+yellowstone-vixen-yellowstone-grpc-source = "*"
+tokio = "*"
